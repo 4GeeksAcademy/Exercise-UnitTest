@@ -1,19 +1,16 @@
-let oneEuroIs = {
-    "JPY": 156.5, // Japan yen
-    "USD": 1.07, // US dollar
-    "GBP": 0.87, // British pound
-};
-
-function fromDollarToYen(dollars) {
-    return (dollars / oneEuroIs["USD"]) * oneEuroIs["JPY"];
+const sum = (a,b) => {
+    return a+b
 }
+console.log(sum(7,3))
 
-function fromEuroToDollar(euros) {
-    return euros * oneEuroIs["USD"];
+const fromEuroToDollar = function(valueInEuro) {
+    return valueInDollar = valueInEuro * 1.07;;
 }
-
-function fromYenToPound(yen) {
-    return (yen / oneEuroIs["JPY"]) * oneEuroIs["GBP"];
+const fromDollarToYen = function(valueInDollar) {   
+    return valueInYen = valueInDollar * 149.03;;
 }
-
-module.exports = { fromEuroToDollar, fromDollarToYen, fromYenToPound };
+const fromYenToPound = function(valueInYen) {
+    return valueInPound = valueInYen * 0.0072;;
+}
+console.log(fromYenToPound(1000))
+module.exports = { sum, fromEuroToDollar, fromDollarToYen, fromYenToPound }
